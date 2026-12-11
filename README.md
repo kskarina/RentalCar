@@ -2,6 +2,8 @@
 
 A frontend for a car rental service. Browse the catalog, filter cars by brand, price and mileage, open a car to see its full details and send a booking request.
 
+**Live demo:** [https://rental-car-gamma-lyart.vercel.app](https://rental-car-gamma-lyart.vercel.app)
+
 ## Features
 
 - **Home page** with a hero section and a button that leads to the catalog.
