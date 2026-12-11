@@ -5,6 +5,12 @@ import "modern-normalize/modern-normalize.css";
 import "./globals.css";
 import Header from "@/components/Header/Header";
 import TanStackProvider from "@/components/TanStackProvider/TanStackProvider";
+import {
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_URL,
+  getSocialMetadata,
+} from "@/lib/metadata";
 
 const manrope = Manrope({
   subsets: ["latin"],
@@ -13,12 +19,17 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "RentalCar",
-    template: "%s | RentalCar",
+    default: SITE_NAME,
+    template: `%s | ${SITE_NAME}`,
   },
-  description:
-    "Rent a car for your next trip: browse the catalog and book online.",
+  description: SITE_DESCRIPTION,
+  ...getSocialMetadata({
+    title: SITE_NAME,
+    description: SITE_DESCRIPTION,
+    path: "/",
+  }),
 };
 
 export default function RootLayout({

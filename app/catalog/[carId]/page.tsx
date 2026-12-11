@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { isAxiosError } from "axios";
 import CarDetails from "@/components/CarDetails/CarDetails";
 import { fetchCarById } from "@/lib/api";
+import { getSocialMetadata } from "@/lib/metadata";
 
 interface CarPageProps {
   params: Promise<{ carId: string }>;
@@ -33,9 +34,17 @@ export async function generateMetadata({
       return { title: "Car not found" };
     }
 
+    const title = `${car.brand} ${car.model}, ${car.year}`;
+
     return {
-      title: `${car.brand} ${car.model}, ${car.year}`,
+      title,
       description: car.description,
+      ...getSocialMetadata({
+        title,
+        description: car.description,
+        path: `/catalog/${car.id}`,
+        image: car.img,
+      }),
     };
   } catch {
     // The page itself shows the error state
