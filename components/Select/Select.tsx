@@ -179,7 +179,7 @@ const Select = ({
           aria-labelledby={labelId}
           aria-haspopup="listbox"
           aria-expanded={isOpen}
-          aria-controls={listId}
+          aria-controls={isOpen ? listId : undefined}
           aria-activedescendant={
             isOpen && activeIndex >= 0 ? optionId(activeIndex) : undefined
           }

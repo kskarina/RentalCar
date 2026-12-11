@@ -45,7 +45,7 @@ const FormField = ({
   };
 
   return (
-    <div className={css.field}>
+    <div>
       <div className={css.wrapper}>
         <label className="visually-hidden" htmlFor={id}>
           {label}

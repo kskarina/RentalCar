@@ -24,7 +24,7 @@ const CarDetails = ({ car }: CarDetailsProps) => (
           src={car.img}
           alt={`${car.brand} ${car.model}`}
           fill
-          priority
+          preload
           sizes="(max-width: 1023px) 100vw, 640px"
         />
       </div>

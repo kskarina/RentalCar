@@ -58,9 +58,7 @@ const CarCard = ({ car, isEager = false }: CarCardProps) => {
             <p className={css.price}>${rentalPrice}</p>
           </div>
           <div className={css.tags}>
-            <TagList
-              items={[location.city, location.country, rentalCompany]}
-            />
+            <TagList items={[location.city, location.country, rentalCompany]} />
             <TagList items={[type, `${formatNumber(mileage)} km`]} />
           </div>
         </div>
