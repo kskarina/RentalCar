@@ -1,0 +1,61 @@
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 640fr) minmax(0, 528fr);
+  grid-template-areas: "media info";
+  gap: 32px;
+  align-items: start;
+  padding-block: 84px 104px;
+}
+
+.info {
+  grid-area: info;
+}
+
+.media {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  grid-area: media;
+}
+
+.photo {
+  position: relative;
+  aspect-ratio: 640 / 512;
+  overflow: hidden;
+  background-color: var(--color-badges);
+  border-radius: 16px;
+}
+
+.image {
+  object-fit: cover;
+}
+
+@media (max-width: 1023px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "photo"
+      "info"
+      "booking";
+  }
+
+  /* The photo and the form become grid items of their own, so that the info
+     can stand between them */
+  .media {
+    display: contents;
+  }
+
+  .photo {
+    grid-area: photo;
+  }
+
+  .booking {
+    grid-area: booking;
+  }
+}
+
+@media (max-width: 599px) {
+  .layout {
+    padding-block: 32px 64px;
+  }
+}

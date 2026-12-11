@@ -1,5 +1,7 @@
 import axios from "axios";
 import type {
+  BookingRequest,
+  Car,
   CarsFilters,
   CarsFiltersOptions,
   CarsResponse,
@@ -30,3 +32,18 @@ export const fetchCarsFiltersOptions =
     const { data } = await api.get<CarsFiltersOptions>("/cars/filters");
     return data;
   };
+
+export const fetchCarById = async (id: string): Promise<Car> => {
+  const { data } = await api.get<Car>(`/cars/${encodeURIComponent(id)}`);
+  return data;
+};
+
+export const createBookingRequest = async (
+  carId: string,
+  request: BookingRequest,
+): Promise<void> => {
+  await api.post(
+    `/cars/${encodeURIComponent(carId)}/booking-requests`,
+    request,
+  );
+};

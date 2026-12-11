@@ -13,8 +13,8 @@ const navLinks = [
 const Header = () => {
   const pathname = usePathname();
 
-  const isActive = (href: string) =>
-    href === "/" ? pathname === "/" : pathname.startsWith(href);
+  // Exact match: on a car page (/catalog/<id>) neither link is highlighted
+  const isActive = (href: string) => pathname === href;
 
   return (
     <header className={css.header}>

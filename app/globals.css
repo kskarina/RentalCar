@@ -10,6 +10,7 @@
   --color-accent-hover: #0095ba;
   --color-bg: #f5f5f5;
   --color-error: #ec383b;
+  --color-error-light: #ffdfdf;
 
   --font-family: var(--font-manrope), system-ui, sans-serif;
 

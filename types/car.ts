@@ -36,6 +36,12 @@ export interface CarsResponse {
   perPage: number;
 }
 
+export interface BookingRequest {
+  name: string;
+  email: string;
+  comment?: string;
+}
+
 export interface CarsFiltersOptions {
   brands: string[];
   price: {

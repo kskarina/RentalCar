@@ -1,6 +1,14 @@
 import css from "./Loader.module.css";
 
-const Loader = () => (
+interface LoaderProps {
+  title?: string;
+  text?: string;
+}
+
+const Loader = ({
+  title = "Loading cars...",
+  text = "Please wait while we fetch the best cars for you",
+}: LoaderProps) => (
   <div className={css.modal} role="status">
     <svg
       className={css.spinner}
@@ -24,8 +32,8 @@ const Loader = () => (
       />
     </svg>
     <div className={css.text}>
-      <p className={css.title}>Loading cars...</p>
-      <p>Please wait while we fetch the best cars for you</p>
+      <p className={css.title}>{title}</p>
+      <p>{text}</p>
     </div>
   </div>
 );
