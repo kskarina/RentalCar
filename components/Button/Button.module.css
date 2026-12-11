@@ -10,10 +10,28 @@
   color: var(--color-white);
   background-color: var(--color-accent);
   border-radius: 12px;
-  transition: background-color 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
 }
 
-.button:hover,
+.button:not(:disabled):hover,
 .button:focus-visible {
   background-color: var(--color-accent-hover);
+}
+
+.button:disabled {
+  cursor: default;
+}
+
+.outline {
+  color: var(--color-main);
+  background-color: transparent;
+  border: 1px solid var(--color-accent);
+}
+
+.outline:not(:disabled):hover,
+.outline:focus-visible {
+  background-color: transparent;
+  border-color: var(--color-accent-hover);
 }
