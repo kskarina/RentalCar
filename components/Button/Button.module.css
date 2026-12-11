@@ -1,0 +1,19 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding-inline: 24px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  color: var(--color-white);
+  background-color: var(--color-accent);
+  border-radius: 12px;
+  transition: background-color 0.2s ease;
+}
+
+.button:hover,
+.button:focus-visible {
+  background-color: var(--color-accent-hover);
+}

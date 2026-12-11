@@ -1,3 +1,5 @@
+import Hero from "@/components/Hero/Hero";
+
 export default function HomePage() {
-  return <h1>RentalCar</h1>;
+  return <Hero />;
 }
