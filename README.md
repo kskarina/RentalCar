@@ -13,7 +13,7 @@ A frontend for a car rental service. Browse the catalog, filter cars by brand, p
 - **Car details page** with one photo, rental conditions, specifications and features.
 - **Booking form** with validation (Formik and Yup). The request is sent to the backend, and a notification shows the result.
 - **Not found and error pages** for a car that does not exist or cannot be loaded.
-- Page titles and descriptions, and a favicon.
+- Page titles and descriptions, Open Graph and Twitter tags for link previews, and a favicon.
 - Desktop-first layout: the catalog grid and the details page switch to fewer columns on narrower screens.
 
 ## Tech stack
@@ -63,7 +63,11 @@ Open [http://localhost:3000](http://localhost:3000). No environment variables ar
 ```text
 app/          routes (/, /catalog, /catalog/[carId]), layout, global styles, favicon
 components/   UI components, each in its own folder with a CSS Module
-lib/          API client and formatting helpers
+lib/          API client, formatting and metadata helpers
 types/        TypeScript types
 public/       static images
 ```
+
+## Author
+
+Karina, GitHub: [kskarina](https://github.com/kskarina)
