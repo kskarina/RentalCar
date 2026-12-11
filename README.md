@@ -70,4 +70,4 @@ public/       static images
 
 ## Author
 
-Karina, GitHub: [kskarina](https://github.com/kskarina)
+Струпінська Каріна, GitHub: [kskarina](https://github.com/kskarina)
